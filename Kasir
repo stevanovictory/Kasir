@@ -1,16 +1,16 @@
 print("PROGRAM KASIR MINI ")
 
-nama_barang = input("Masukkan nama barang : ")
-harga_barang = int(input("Masukkan harga barang : "))
-jumlah_barang = int(input("Masukkan jumlah barang : "))
+nama_barang = input("masukkan nama barang : ")
+harga_barang = int(input("masukkan harga barang : "))
+jumlah_barang = int(input("masukkan jumlah barang : "))
 
 total = harga_barang * jumlah_barang
 
 print("\nSTRUK BELANJA")
-print("Nama Barang  :", nama_barang)
-print("Harga Barang :", harga_barang)
-print("Jumlah       :", jumlah_barang)
-print("Total Bayar  :", total)
+print("nama barang  :", nama_barang)
+print("harga barang :", harga_barang)
+print("jumlah       :", jumlah_barang)
+print("total bayar  :", total)
 
 if total >= 100000:
     diskon = total * 0.1
@@ -19,7 +19,7 @@ if total >= 100000:
     print("Diskon 10%   :", int(diskon))
     print("Total Akhir  :", int(bayar))
 else:
-    print("Diskon       : Tidak ada")
-    print("Total Akhir  :", total)
+    print("diskon       : tidak ada")
+    print("total akhir  :", total)
 
-print("Terima kasih sudah berbelanja")
+print("terima kasih sudah berbelanja")
